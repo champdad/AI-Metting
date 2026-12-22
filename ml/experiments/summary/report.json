@@ -1,0 +1,57 @@
+{
+  "name": "Résumé extractif",
+  "dataset": "Réunions fictives annotées (FR/EN)",
+  "task": "Résumé",
+  "rows": 112,
+  "metrics": {
+    "Global · modèle": {
+      "F1": 0.9655,
+      "Précision": 0.9333,
+      "Rappel": 1.0
+    },
+    "Global · référence": {
+      "F1": 0.8235,
+      "Précision": 0.7,
+      "Rappel": 1.0
+    },
+    "FR · modèle": {
+      "F1": 0.9333,
+      "Précision": 0.875,
+      "Rappel": 1.0
+    },
+    "FR · référence": {
+      "F1": 0.8235,
+      "Précision": 0.7,
+      "Rappel": 1.0
+    },
+    "EN · modèle": {
+      "F1": 1.0,
+      "Précision": 1.0,
+      "Rappel": 1.0
+    },
+    "EN · référence": {
+      "F1": 0.8235,
+      "Précision": 0.7,
+      "Rappel": 1.0
+    }
+  },
+  "meetings": 16,
+  "splits": {
+    "train": {
+      "meetings": 64,
+      "sentences": 448
+    },
+    "validation": {
+      "meetings": 12,
+      "sentences": 72
+    },
+    "test": {
+      "meetings": 16,
+      "sentences": 112
+    }
+  },
+  "checkpoint": "summary-fr-en.json.gz",
+  "threshold": 0.4,
+  "algorithm": "LogisticRegression",
+  "scikit_learn": "1.9.1"
+}

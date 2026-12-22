@@ -1,0 +1,6 @@
+Maya: Today we are reviewing the customer portal pilot. Twelve customers participated and the sign-up feedback was positive.
+Leo: We decided to launch the portal for the pilot customers on September 15.
+Maya: Leo must finish the help page by Friday.
+Nina: Nina will send the onboarding guide to the support team by Thursday.
+Leo: Monitoring is blocked by missing access to the test environment.
+Nina: Who can approve the translations before launch?

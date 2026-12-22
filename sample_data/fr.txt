@@ -1,0 +1,6 @@
+Sophie : L’objectif est de préparer le lancement du portail client. La phase pilote a réuni douze clients et les retours sur le parcours d’inscription sont positifs.
+Karim : Nous avons décidé de lancer le portail le 15 septembre auprès des clients pilotes.
+Sophie : Karim doit finaliser la page d’aide avant vendredi.
+Lucie : Jeudi, Lucie doit envoyer le guide de démarrage à l’équipe support.
+Karim : Le suivi des notifications est bloqué par un accès manquant à l’environnement de test.
+Lucie : Qui pourra valider les traductions avant le lancement ?
